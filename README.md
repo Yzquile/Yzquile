@@ -1,14 +1,20 @@
-# 💫 About Me:
-Hey there! I'm Jonathan, a passionate aspiring web developer with a strong focus on building dynamic, real-world web applications. I’m currently planning an **Inventory Management SaaS** aimed at helping small businesses manage stock across multiple branches.
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:9333ea&height=200&section=header&text=Hi%2C%20I%27m%20Jonathan%20%F0%9F%91%8B&fontSize=35&fontColor=ffffff&animation=fadeIn" />
 
-My main stack revolves around **Laravel 12**, **React** (via **Inertia.js**), and **Tailwind CSS**. I’ve built booking systems, calendar-based availability tools, and real-time messaging—all on shared hosting environments, which has taught me how to adapt and optimize for constraints.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C2CB&width=520&lines=BSIT+Student+%F0%9F%93%96;Full-Stack+Web+Developer+%F0%9F%92%BC" alt="Typing SVG" />
+</p>
 
-I love solving problems, building clean UIs, and iterating on systems until they just work. If you’re into pragmatic development, real user workflows, or just geeking out about web dev on a budget—let’s connect!
+I’m a BSIT student and full‑stack web developer building practical, user‑focused web applications. I work across PHP/Laravel and modern JavaScript (React/Inertia) and style with Tailwind CSS. My repositories include booking and resort-management apps, mobile projects, a face‑recognition attendance prototype, weather and media apps, and a number of production-oriented utilities. I enjoy shipping features that solve real user needs, optimizing for constrained hosting, and joining teams where I can learn and contribute to product-focused engineering.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://web.facebook.com/hero.776972/)  
+## 🌱 Currently
+- Studying BSIT while building real projects to gain professional experience.
+<!-- Open to internships, part‑time roles, junior developer positions, and mentorship opportunities. -->
 
-# 💻 Tech Stack:
+## 🌐 Socials
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://web.facebook.com/hero.776972/](https://www.facebook.com/profile.php?id=61581458731740))  
+
+## 💻 Tech Stack
 ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-800080?style=for-the-badge&logo=javascript&logoColor=white)
@@ -18,7 +24,32 @@ I love solving problems, building clean UIs, and iterating on systems until they
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-# 📊 GitHub Stats:
+<!--
+## 📂 Selected projects (from this account)
+- visita-siquijor, visita-siquijor-v2 — travel/resort demos (listings, booking UX)
+- PMG-Resort-Booking-System, riviera, riviera_resort — booking and resort management
+- habistay-laravel-api, habistay-frontend, habistay-mobile — API + frontend + mobile clients
+- Face-Recognition-Attendance-System — experimental biometric/attendance prototype
+- next-weather — weather app demo
+- jmovie-app, jmovies — media/movie client projects
+- filetr.ee — file/project utilities
+- islandsoul, sig-express, barangay, quinns — assorted demos and full-stack examples
+
+## 🔧 How I work
+- Start with core user flows and iterate quickly to production‑quality features.
+- Prefer pragmatic, testable solutions that are easy to maintain.
+- Balance clean UI/UX with backend reliability and performance for constrained hosting. 
+
+## 🎯 Open to
+# Internships, part‑time roles, and junior/full‑stack developer positions.
+# Mentorship, code reviews, and collaboration opportunities where I can learn and grow.
+# Project work involving web apps, SaaS features, or mobile integrations. -->
+
+## 📫 Contact
+- Email: <joensal.creates@gmail.com>
+<!-- LinkedIn / Portfolio: (link here)-->
+
+## 📊 GitHub Stats
 ![](https://github-readme-stats.vercel.app/api?username=yzquile&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=yzquile&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=yzquile&theme=radical&hide_border=false&layout=compact)
@@ -29,20 +60,5 @@ I love solving problems, building clean UIs, and iterating on systems until they
 ---
 [![](https://visitcount.itsvg.in/api?id=yzquile&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly generated with GPRM and some caffeine ☕ -->
-
-
-<!--
-**Yzquile/Yzquile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,100:06b6d4&height=120&section=footer" />
