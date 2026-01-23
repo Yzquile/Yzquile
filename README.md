@@ -5,10 +5,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C2CB&width=520&lines=BSIT+Student+%F0%9F%93%96;Full-Stack+Web+Developer+%F0%9F%92%BC" alt="Typing SVG" />
 </p>
 
-I’m a BSIT student and full‑stack web developer building practical, user‑focused web applications. I work across PHP/Laravel and modern JavaScript (React/Inertia) and style with Tailwind CSS. My repositories include booking and resort-management apps, mobile projects, a face‑recognition attendance prototype, weather and media apps, and a number of production-oriented utilities. I enjoy shipping features that solve real user needs, optimizing for constrained hosting, and joining teams where I can learn and contribute to product-focused engineering.
+I’m a junior full-stack web developer focused on building practical, user-centered web applications. I work with PHP/Laravel and modern JavaScript (React/Inertia), and I use Tailwind CSS for fast, maintainable UI development.
+
+My repositories showcase booking and resort-management systems, mobile projects, a face-recognition attendance prototype, weather and media apps, and other production-oriented tools. I enjoy working within real constraints, shipping features end-to-end, and continuously improving through hands-on development.
 
 ## 🌱 Currently
-- Studying BSIT while building real projects to gain professional experience.
+Building real-world projects and continuously improving my skills through hands-on development.
+<!-- Studying BSIT while building real projects to gain professional experience. -->
 <!-- Open to internships, part‑time roles, junior developer positions, and mentorship opportunities. -->
 
 ## 🌐 Socials
@@ -23,27 +26,6 @@ I’m a BSIT student and full‑stack web developer building practical, user‑f
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-<!--
-## 📂 Selected projects (from this account)
-- visita-siquijor, visita-siquijor-v2 — travel/resort demos (listings, booking UX)
-- PMG-Resort-Booking-System, riviera, riviera_resort — booking and resort management
-- habistay-laravel-api, habistay-frontend, habistay-mobile — API + frontend + mobile clients
-- Face-Recognition-Attendance-System — experimental biometric/attendance prototype
-- next-weather — weather app demo
-- jmovie-app, jmovies — media/movie client projects
-- filetr.ee — file/project utilities
-- islandsoul, sig-express, barangay, quinns — assorted demos and full-stack examples
-
-## 🔧 How I work
-- Start with core user flows and iterate quickly to production‑quality features.
-- Prefer pragmatic, testable solutions that are easy to maintain.
-- Balance clean UI/UX with backend reliability and performance for constrained hosting. 
-
-## 🎯 Open to
-# Internships, part‑time roles, and junior/full‑stack developer positions.
-# Mentorship, code reviews, and collaboration opportunities where I can learn and grow.
-# Project work involving web apps, SaaS features, or mobile integrations. -->
 
 ## 📫 Contact
 - Email: <joensal.creates@gmail.com>
