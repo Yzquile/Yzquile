@@ -1,69 +1,59 @@
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:9333ea&height=200&section=header&text=Jonathan%20Alvarado%20🚀&fontSize=35&fontColor=ffffff&animation=fadeIn" />
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:0f3d68&height=200&section=header&text=Jonathan%20Alvarado&fontSize=38&fontColor=ffffff&animation=fadeIn" alt="Jonathan Alvarado banner" />
 
-<!-- <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C2CB&width=520&lines=BSIT+Student+%F0%9F%93%96;Full-Stack+Web+Developer+%F0%9F%92%BC" alt="Typing SVG" /> </p> -->
+# Hi, I'm Jonathan 👋
 
-# 👋 About Me
+I'm an Information Technology student and developer from Siquijor, Philippines. I build web and mobile applications that make everyday work easier for communities, schools, and small businesses.
 
-I build automation systems, AI-powered workflows, and modern web applications that help businesses eliminate repetitive work and operate more efficiently.
+Studying IT while helping run our printing business has shaped the kind of developer I want to be. I’ve seen how much time people spend following up on orders, keeping track of requests, and finding reliable information. Those everyday experiences inspire me to build systems that are useful to the people and communities around me.
 
-My work combines full-stack development with workflow automation using tools like n8n, APIs, AI integrations, databases, and modern frontend frameworks.
+## Projects I've Built and Am Building
 
-I enjoy building practical systems that solve real operational problems — from unified inboxes and automated content pipelines to AI-powered portfolio assistants and business workflow automations.
+- **BetterLazi** — a community civic portal for Lazi, Siquijor
+- **DART** — a document request and tracking portal for a college registrar’s office, developed as an academic project
+- **PetBook** — a pet care mobile app with a directory, messaging, lost and found, and moderation features, developed as a school project
+- **Happy2Print Studio** — a system I’m building for my own small business to manage orders, design requests, production, inventory, and sales
 
-## ⚡ What I Work On
+## Current Focus
 
-- AI & Workflow Automation
-- API Integrations
-- Full-Stack Web Applications
-- CRM & Business Process Automation
-- AI Chatbots & RAG Systems
-- Internal Tools & Dashboards
-- Automation Pipelines
-- Frontend UI Development
+- Full-stack web development
+- Civic tech and community services
+- Business systems for small teams
+- Database design, authentication, and practical user experience
 
-## 🚀 Current Focus
+## Tech I Work With
 
-- Building AI automation systems with n8n
-- Developing AI-powered business workflows
-- Creating scalable automation solutions for clients
-- Expanding expertise in integrations, APIs, and AI tools
+**Frontend & Mobile**
 
-## 🛠️ Tech Stack
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Automation & AI
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge&logo=openai&logoColor=white)
+**Backend & Data**
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Frontend
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+**Tools**
 
-### Backend & Database
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
----
+## Beyond Code
 
-## 🌐 Connect With Me
+I'm also involved in a small printing and creative business. Working close to customers, design requests, orders, and production helps me understand the day-to-day problems that software should solve.
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61581458731740)
+## Connect With Me
 
-- 📫 Email: **joensal.creates@gmail.com**
-- 🌐 Website: **https://joensal.ninja/**
-
-<!-- Portfolio Link Here -->
-<!-- LinkedIn Link Here -->
+- 🌐 [Portfolio](https://joensal.ninja/)
+- 📫 [Email](mailto:joensal.creates@gmail.com)
+- 💬 [Facebook](https://www.facebook.com/profile.php?id=61581458731740)
 
 ---
 
@@ -86,4 +76,4 @@ I enjoy building practical systems that solve real operational problems — from
 [![](https://visitcount.itsvg.in/api?id=yzquile&icon=0&color=1)](https://visitcount.itsvg.in)
 
 <!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333ea,100:06b6d4&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3d68,100:0f766e&height=120&section=footer" alt="" />
